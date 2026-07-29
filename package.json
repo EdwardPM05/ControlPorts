@@ -1,0 +1,36 @@
+{
+  "name": "controlports",
+  "version": "1.0.2",
+  "description": "CLI para ver y gestionar procesos en puertos en Windows",
+  "main": "index.js",
+  "bin": {
+    "open": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "cli",
+    "ports",
+    "process",
+    "windows",
+    "network",
+    "kill",
+    "taskkill",
+    "netstat"
+  ],
+  "author": "gracia-edward",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gracia-edward/controlports.git"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.3",
+    "commander": "^11.1.0"
+  }
+}
