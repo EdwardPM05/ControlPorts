@@ -10,7 +10,7 @@ const { displayPorts, displayProcessInfo, displaySuccess, displayError } = requi
 function showWelcome(isFirstTime = true) {
   console.log('');
   console.log(chalk.cyan.bold('  ╔══════════════════════════════════════╗'));
-  console.log(chalk.cyan.bold('  ║       ControlPorts v1.0.0            ║'));
+  console.log(chalk.cyan.bold('  ║       ControlPorts v1.0.4            ║'));
   console.log(chalk.cyan.bold('  ║  Gestor de Puertos y Procesos        ║'));
   console.log(chalk.cyan.bold('  ╚══════════════════════════════════════╝'));
   console.log('');
@@ -151,9 +151,9 @@ async function interactiveMenu() {
 const program = new Command();
 
 program
-  .name('pt')
+  .name('controlports')
   .description('CLI para ver y gestionar procesos en puertos')
-  .version('1.0.2');
+  .version('1.0.4');
 
 program
   .command('list')

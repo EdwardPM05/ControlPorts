@@ -13,24 +13,24 @@ npm install -g controlports
 ### Menú interactivo
 
 ```bash
-open controlports
+controlports
 ```
 
 ### Comandos directos
 
 ```bash
-open controlports list                    # Listar todos los puertos
-open controlports find <nombre>           # Buscar proceso por nombre
-open controlports info <puerto>           # Ver info de un puerto
-open controlports kill --port <puerto>    # Terminar proceso por puerto
-open controlports kill --pid <pid>        # Terminar proceso por PID
+controlports list                    # Listar todos los puertos
+controlports find <nombre>           # Buscar proceso por nombre
+controlports info <puerto>           # Ver info de un puerto
+controlports kill --port <puerto>    # Terminar proceso por puerto
+controlports kill --pid <pid>        # Terminar proceso por PID
 ```
 
 ## Ejemplo
 
 ```
   ╔══════════════════════════════════════╗
-  ║       ControlPorts v1.0.0            ║
+  ║       ControlPorts v1.0.4            ║
   ║  Gestor de Puertos y Procesos        ║
   ╚══════════════════════════════════════╝
 
